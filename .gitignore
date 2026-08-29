@@ -1,0 +1,19 @@
+# Node / Frontend
+library-frontend/node_modules
+library-frontend/dist
+library-frontend/.env
+
+# Java / Backend
+library-backend/target
+library-backend/.mvn
+library-backend/mvnw
+library-backend/mvnw.cmd
+*.class
+*.jar
+*.war
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
